@@ -1,0 +1,13 @@
+{
+  "name": "minhamorada",
+  "version": "1.0.0",
+  "description": "Search 77,000+ Portuguese real estate listings. Find apartments and houses for sale or rent across all 18 districts of Portugal. No authentication required.",
+  "url": "https://minhamorada.pt/api/mcp",
+  "transport": "streamable-http",
+  "authentication": { "type": "none" },
+  "tools": ["search_properties", "get_property", "market_stats", "calculate_commute"],
+  "tags": ["real-estate", "portugal", "property-search", "housing", "imóveis", "lisbon", "porto"],
+  "homepage": "https://minhamorada.pt",
+  "docs": "https://minhamorada.pt/api/docs",
+  "license": "MIT"
+}
